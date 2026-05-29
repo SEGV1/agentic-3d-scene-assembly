@@ -1,0 +1,20 @@
+NAIVE AGENT VALIDATION
+[step12_explicit_validate] FAIL ✗  errors=3  warnings=0  repairs=0
+  ✗ [gap_error] 'conv_2'.input → 'conv_1'.output gap=0.500m
+  ✗ [height_mismatch] 'group_conv_2_3' surface_y=0.001m vs reference 0.800m (Δ=79.9cm)
+  ✗ [compound_partial_transform] Child 'conv_3' is 2.00m from parent 'group_conv_2_3' (expected < 0.01m) — possible partial transform
+
+STRUCTURED AGENT VALIDATION
+[step13_explicit_validate] PASS ✓  errors=0  warnings=0  repairs=0
+
+COMPARISON TABLE
+==========================================================
+METRIC                                NAIVE   STRUCTURED
+==========================================================
+  Errors detected                         9            1
+  Unrepaired errors (final)               9            1
+  Warnings                                0            5
+  Auto-repairs applied                    0            0
+  Objects in scene                        6            5
+  Final validation                   FAIL ✗       PASS ✓
+==========================================================
